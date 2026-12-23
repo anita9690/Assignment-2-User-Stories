@@ -1,5 +1,7 @@
 # Assignment-2-User-Stories
 
+Student Skill Development Portal
+
 US01-	As a student, I want to register on the portal so that I can create my account and access the system.	
 
 US02-	As a student, I want to log in securely so that I can access my personal dashboard.	
