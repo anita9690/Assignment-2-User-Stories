@@ -1,23 +1,17 @@
 # Assignment-2-User-Stories
 
-Student Skill Development Portal
+Student Activity Management System
 
-US01-	As a student, I want to register on the portal so that I can create my account and access the system.	
+US01-	As a student, I want to register on the System so that I can Participate in activities.
 
-US02-	As a student, I want to log in securely so that I can access my personal dashboard.	
+US02-	As a student, I want to log in securely so that my data remains protected.
 
-US03-	As a student, I want to create and update my profile so that I can maintain my academic and personal information.
+US03-	As a student, I want to view upcoming events so that I can choose events of interest.
 
-US04-	As a student, I want to add and manage my technical and soft skills so that I can showcase my abilities.	
+US04-	As a student, I want to register for an event so that my participation is recorded.
 
-US05-	As a student, I want to view available skill development courses so that I can choose courses according to my interests.	
+US05-	As an admin, I want to add new events so that students can participate.
 
-US06-	As a student, I want to enroll in skill development programs so that I can improve my knowledge and abilities.	
+US06-	As an admin, I want to approve student participation so that events are properly.
 
-US07-	As a student, I want to upload certificates so that I can showcase my completed courses and achievements.	
-
-US08-	As a student, I want to track my skill development progress so that I can monitor my improvement.	
-
-US09-	As an admin, I want to manage students, courses, and skill categories so that I can maintain the portal efficiently.	
-
-US10-	As an admin, I want to generate student skill development reports so that I can evaluate students' overall performance.
+US07-	As a faculty coordinator, I want to view participation reports so that I can track student involvement.
